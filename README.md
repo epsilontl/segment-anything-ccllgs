@@ -1,0 +1,2 @@
+# Segment-Anything-ccllgs
+This is the modidied version of [SAM](https://github.com/facebookresearch/segment-anything) for [CCL-LGS](https://github.com/epsilontl/CCL-LGS). Please follow the original repository of [SAM](https://github.com/facebookresearch/segment-anything) to install.
